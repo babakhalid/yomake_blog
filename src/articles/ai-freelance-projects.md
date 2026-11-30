@@ -2,7 +2,7 @@
 title: "AI Freelance Projects: 52% Bigger Budgets, Same Hourly Rate"
 description: "AI freelance projects carry 52% bigger fixed-price budgets, an OpenAI and Upwork report finds. See what to sell now and how to package it with Youmake."
 date: "2026-11-14"
-updated: "2026-11-22"
+updated: "2026-11-30"
 author: "Khalid BABA"
 tags: ["Freelancing", "Upwork", "OpenAI", "Careers"]
 topic: "future-of-work"
@@ -67,7 +67,7 @@ Youmake builds websites, web apps, mobile apps and slide decks from a descriptio
 
 If you only need a showcase first, start from the [portfolio website template](/templates/portfolio-website). For the general approach, our guide to the [best AI app builders](/articles/best-ai-app-builders) explains what these tools can and cannot do, and the piece on [AI app builders that let you export your code](/articles/ai-app-builder-code-export) covers why ownership matters when you hand work to a client.
 
-Bigger projects also mean more status questions. A [client portal builder](/articles/client-portal-builder) guide shows how to give each client one private page for files and approvals, and the [client portal use case](https://www.youmake.dev/use-cases/client-portal) shows what that looks like. If the bundle grows into a small studio, read how to start [an agency with AI builders](/articles/lovable-agency). People leaving a salaried job for freelance work can pair this with the [Microsoft Voluntary Exit Offer](/articles/microsoft-voluntary-exit-offer) guide.
+Bigger projects also mean more status questions. A [client portal builder](/articles/client-portal-builder) guide shows how to give each client one private page for files and approvals, and the [client portal use case](https://www.youmake.dev/use-cases/client-portal) shows what that looks like. If the bundle grows into a small studio, read how to start [an agency with AI builders](/articles/lovable-agency). People leaving a salaried job for freelance work can pair this with the [Microsoft Voluntary Exit Offer](/articles/microsoft-voluntary-exit-offer) guide. If you have not landed a first job yet, the piece on [entry-level jobs and AI](/articles/entry-level-jobs-ai) shows how one client project can stand in for the experience employers ask for.
 
 ## Honest limits
 
