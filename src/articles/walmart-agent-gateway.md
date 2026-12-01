@@ -2,7 +2,7 @@
 title: "Walmart Agent Gateway: What Small Online Stores Should Do Now"
 description: "Walmart Agent Gateway lets approved AI agents shop under spending limits and written terms. What Walmart published, and five things a small store can copy."
 date: "2026-11-23"
-updated: "2026-11-24"
+updated: "2026-12-01"
 author: "Khalid BABA"
 tags: ["Walmart", "AI Agents", "Ecommerce", "Small Business", "Youmake"]
 topic: "ai-industry"
@@ -57,7 +57,7 @@ If you sell on Walmart Marketplace, the advice from Walmart is more direct. Mani
 2. **Add product structured data.** Google's merchant listing documentation requires `name`, `image` and an `offers` block with `price` and `priceCurrency`. It recommends `availability`, `hasMerchantReturnPolicy` and `shippingDetails`.
 3. **Show one price, with fees before checkout.** An agent working under a $50 limit will abandon an order that turns into $58 at the end.
 4. **Rewrite your returns policy to cover agent orders.** One sentence does it: an order placed by an AI assistant on your behalf is returnable on the same terms as any other order.
-5. **Publish your own terms for AI agents.** A short page saying what agents may do on your site, that purchases need the customer's approval, and that you block agents that scrape or misbehave. Walmart's seven rules are a good starting draft.
+5. **Publish your own terms for AI agents.** A short page saying what agents may do on your site, that purchases need the customer's approval, and that you block agents that scrape or misbehave. Walmart's seven rules are a good starting draft. If you also sell to customers in Europe, add the notices covered in [the EU AI Act for small business](/articles/eu-ai-act-small-business).
 
 **[Build a store agents can read: start a 3-day Youmake trial for $1 →](https://www.youmake.dev/ai-website-builder)**
 
