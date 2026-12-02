@@ -2,7 +2,7 @@
 title: "Claude Fable 5.2 API Pricing: 20% Cheaper, Still 2x Opus 5.5"
 description: "Claude Fable 5.2 API pricing is $8 in and $40 out per million tokens. See the monthly math, when the cheaper Opus 5.5 is enough, and how to build around it."
 date: "2026-11-16"
-updated: "2026-11-17"
+updated: "2026-12-02"
 author: "Khalid BABA"
 tags: ["Claude", "AI API", "AI Pricing", "AI Agents"]
 topic: "ai-agents-tools"
@@ -101,7 +101,7 @@ If this is your first build, read [how to build an app without coding](/articles
 
 ## Related reading
 
-The same budgeting method works on other vendors. Our guide to [Gemini 4 Argon API pricing](/articles/gemini-4-argon-api-pricing) covers Google's price step on December 1. For long agent tasks, see [vibe coding vs agentic coding](/articles/vibe-coding-vs-agentic-coding) and the [Agent Skills open standard](/articles/agent-skills-open-standard). More coverage sits in the [AI Agents & Tools hub](/topics/ai-agents-tools).
+The same budgeting method works on other vendors. Our guide to [Gemini 4 Argon API pricing](/articles/gemini-4-argon-api-pricing) covers Google's price step on December 1. For a much cheaper open-weight option, see [Amazon Ergo API pricing](/articles/amazon-ergo-api-pricing) on Bedrock. For long agent tasks, see [vibe coding vs agentic coding](/articles/vibe-coding-vs-agentic-coding) and the [Agent Skills open standard](/articles/agent-skills-open-standard). More coverage sits in the [AI Agents & Tools hub](/topics/ai-agents-tools).
 
 ## Honest limits
 
