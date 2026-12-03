@@ -2,6 +2,7 @@
 title: "Vibe Coding Technical Debt: 82% Pay for Upkeep. A 6-Step Plan"
 description: "Appian's survey of 851 enterprise leaders shows what vibe coding technical debt costs after launch. Here is a 6-step upkeep plan for founders and small teams."
 date: "2026-11-25"
+updated: "2026-12-03"
 author: "Khalid BABA"
 tags: ["Vibe Coding", "Technical Debt", "App Maintenance", "Youmake", "AI App Builder"]
 topic: "vibe-coding"
@@ -89,7 +90,7 @@ Apply only the safe updates. Then tell me which pages or flows I should re-test 
 and update MAINTENANCE.md if anything changed.
 ```
 
-5. Test in the live preview, run the security scan, then publish to your own domain.
+5. Test in the live preview, run the security scan, then publish to your own domain. For changes that touch the database or payments, use the checklist in our guide to [Lovable Drafts and testing AI app changes safely](/articles/lovable-drafts).
 
 ![The Youmake workspace with live preview and agent chat](/images/blog/youmake-workspace-live-preview-agent-chat.webp)
 
