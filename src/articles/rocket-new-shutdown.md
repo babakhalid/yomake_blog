@@ -122,4 +122,3 @@ More guides for people building a company with AI are in our [founders hub](/top
 - Youmake, Code ownership: https://www.youmake.dev/features/code-ownership
 
 *Facts checked on December 4, 2026.*
----
