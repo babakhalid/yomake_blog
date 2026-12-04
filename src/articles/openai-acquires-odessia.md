@@ -2,7 +2,7 @@
 title: "OpenAI Acquires Odessia 27 Days After Launch: Founder Lessons"
 description: "OpenAI acquires Odessia 27 days after its public launch and the service closes. What vertical AI founders should build, own and ship now, with a Youmake prompt."
 date: "2026-11-11"
-updated: "2026-11-19"
+updated: "2026-12-04"
 author: "Khalid BABA"
 tags: ["Founders", "OpenAI", "Vertical AI", "MVP", "Youmake"]
 topic: "founders"
@@ -53,7 +53,7 @@ There is a less flattering side to this story. People who had planned trips in O
 
 Ask the same questions about your own stack. If your app builder closed tomorrow, would you still have the code? Is the customer database in an account you own? Is the domain registered in your name?
 
-This is why Youmake is built around code ownership. You can export your project or sync it to GitHub, and services such as Supabase and Stripe stay in your own accounts. The comparison of [AI app builders that let you export your code](/articles/ai-app-builder-code-export) explains what to check with any builder, including ours.
+This is why Youmake is built around code ownership. You can export your project or sync it to GitHub, and services such as Supabase and Stripe stay in your own accounts. The comparison of [AI app builders that let you export your code](/articles/ai-app-builder-code-export) explains what to check with any builder, including ours. For a step-by-step exit when a builder closes, see our [Rocket.new shutdown checklist](/articles/rocket-new-shutdown).
 
 ## How to build a vertical AI MVP with Youmake
 
