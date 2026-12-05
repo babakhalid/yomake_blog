@@ -2,6 +2,7 @@
 title: "AI Training for Teachers: Build the Course Colleges Rarely Run"
 description: "A survey of 268 teacher educators found 1% of programs teach AI as a standalone course. How to plan and publish your own AI training for teachers."
 date: "2026-11-20"
+updated: "2026-12-05"
 author: "Khalid BABA"
 tags: ["AI in Education", "Teacher Training", "Professional Development", "Course Creators"]
 topic: "ai-education"
@@ -43,7 +44,7 @@ The pattern shows up outside the US too. On November 10, OpenAI published a repo
 
 The survey is close to a syllabus if you read it that way. Each item below comes from a number in the report.
 
-1. **Open with planning and materials.** These are the uses programs already accept: 59% prepare future teachers to use AI for instructional ideas and 54% for course materials.
+1. **Open with planning and materials.** These are the uses programs already accept: 59% prepare future teachers to use AI for instructional ideas and 54% for course materials. If your teachers did this work in a custom GPT, cover [what to save before custom GPTs retire](/articles/custom-gpts-retiring-teachers) and where those tools go next.
 2. **Take a clear position on grading.** Sixty-four percent say their programs do not prepare teachers to grade with AI and should not start, and 55% say the same about feedback. Don't skip the topic. State your district's rule and explain the reasoning.
 3. **Teach the ethics module most programs still lack.** Nearly 9 in 10 teacher educators agree future teachers should be prepared to teach students about ethical AI use, and 28% say their programs do not do it yet. End the module with a deliverable, such as a written [classroom AI policy](/articles/classroom-ai-policy) each participant can use on Monday.
 4. **Split examples by grade band.** Forty-one percent say pre-K and kindergarten teachers should not use AI at all. For high school teachers the figure is 18%. One set of examples for every grade will lose part of the room.
