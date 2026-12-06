@@ -2,7 +2,7 @@
 title: "Agent Skills Open Standard: What Builders Should Do Now"
 description: "Agent Skills moved to the Linux Foundation's AAIF. Learn what the open standard means for builders, how to write a SKILL.md, and what to build with Youmake."
 date: "2026-11-01"
-updated: "2026-11-24"
+updated: "2026-12-06"
 author: "Khalid BABA"
 tags: ["Agent Skills", "AI Agents", "Open Standards", "Guide"]
 topic: "ai-agents-tools"
@@ -43,7 +43,7 @@ Before a shared format, every team that wrote down "how we do code review" or "h
 
 That has three consequences for builders:
 
-1. **Your playbooks are portable.** A skill in your repo travels with your code. If you are weighing tools, our [guide to AI agents versus vibe coding](/articles/vibe-coding-vs-agentic-coding) explains where each style fits.
+1. **Your playbooks are portable.** A skill in your repo travels with your code. The [OpenAI Agent Builder shutdown](/articles/openai-agent-builder-shutdown) showed what happens to agent logic that lives only on a vendor canvas. If you are weighing tools, our [guide to AI agents versus vibe coding](/articles/vibe-coding-vs-agentic-coding) explains where each style fits.
 2. **Quality becomes reviewable.** A skill is a text file, so it goes through pull requests like any other change.
 3. **Security needs attention.** The roadmap includes security guidance for people who write and install skills, which tells you the risk is recognized. A skill can include scripts, so read a skill before installing it, the same way you would read a dependency.
 

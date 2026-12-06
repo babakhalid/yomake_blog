@@ -2,6 +2,7 @@
 title: "Rocket.new Shutdown: 6 Things to Move Before December 31"
 description: "Rocket.new shutdown dates: building ends December 5 and the platform closes December 31, 2026. Six things to move out, and how to keep the app going in Youmake."
 date: "2026-12-04"
+updated: "2026-12-06"
 author: "Khalid BABA"
 tags: ["Founders", "Rocket.new", "Code Export", "MVP", "Youmake"]
 topic: "founders"
@@ -82,7 +83,7 @@ Any company can close, and that includes Youmake. You cannot pick a tool that is
 - the payment account
 - the domain, at your own registrar
 
-Check this before you have customers. Our guide to [AI app builders that let you export your code](/articles/ai-app-builder-code-export) compares how eight tools handle it, and the [day OpenAI bought Odessia](/articles/openai-acquires-odessia) shows the version of this story where users got no notice at all. Rocket's customers got about a month.
+Check this before you have customers. Our guide to [AI app builders that let you export your code](/articles/ai-app-builder-code-export) compares how eight tools handle it, and the [day OpenAI bought Odessia](/articles/openai-acquires-odessia) shows the version of this story where users got no notice at all. Rocket's customers got about a month. Agent workflows carry the same risk: see what teams are doing after the [OpenAI Agent Builder shutdown](/articles/openai-agent-builder-shutdown) on November 30.
 
 TechCrunch described Rocket as a rival to Lovable and Replit, so some readers will be comparing replacements this week. Our lists of [Lovable alternatives](/articles/lovable-alternatives) and [Replit alternatives](/articles/replit-alternatives) cover pricing and hand-off. If the move leaves you with spare time and no customers yet, the numbers in our [solo founder statistics](/articles/solo-founder-statistics) piece argue for spending it on selling.
 
