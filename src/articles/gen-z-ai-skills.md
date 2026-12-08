@@ -6,7 +6,7 @@ author: "Khalid BABA"
 tags: ["Gen Z", "Careers", "AI Skills", "Portfolio"]
 topic: "future-of-work"
 keywords: ["gen z ai skills", "gen z ai at work", "ai skills for young workers", "ai portfolio project"]
-updated: "2026-11-30"
+updated: "2026-12-08"
 published: true
 ---
 
@@ -42,7 +42,7 @@ If you are early in your career, the goal is to make your AI skills observable. 
 1. Pick a problem from your own work or field. A shift scheduler for the café where you worked, a study planner for your course, a tracker your team keeps in a spreadsheet. A real problem gives the project a story an interviewer will ask about. Doing it for a real client goes further, and our guide to [entry-level jobs and AI](/articles/entry-level-jobs-ai) lays out a four-week client project.
 2. Build a working version, not a mockup. Something with a URL a stranger can open.
 3. Write down what you decided and what AI did. Reif's advice is to explain how AI helps you contribute more. A short "how I built this" section does exactly that: the problem, the prompts, what broke, what you fixed and what you would change.
-4. Put it on a page you own. A portfolio page with the live link, a screenshot and the write-up. Link it from your resume and LinkedIn.
+4. Put it on a page you own. A portfolio page with the live link, a screenshot and the write-up. Link it from your resume and LinkedIn. A link people can forward also helps when [AI resume screening](/articles/ai-resume-screening) stops your application before anyone reads it.
 5. Repeat with a second project in a different format. One web app and one mobile app, or one tool and one landing page. A second project shows the first one was not a fluke.
 
 You do not need to be a developer for any of this. If you can describe the problem clearly, you can build the first version. [Start a 3-day Youmake trial for $1 and ship your first project this weekend →](https://www.youmake.dev/)
