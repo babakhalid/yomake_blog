@@ -2,6 +2,7 @@
 title: "EU AI Act for Small Business: What Applies on December 2"
 description: "Two EU AI Act rules apply from December 2, 2026. Which ones reach a small business or app builder outside Europe, and a five-step checklist to follow."
 date: "2026-12-01"
+updated: "2026-12-09"
 author: "Khalid BABA"
 tags: ["EU AI Act", "AI Regulation", "Small Business", "AI Apps", "Youmake"]
 topic: "ai-industry"
@@ -44,7 +45,7 @@ A bakery that posts AI-made product photos is a deployer. A startup that sells a
 
 ### Tell people when they are talking to an AI
 
-This has applied since August 2. If your site has a chatbot or voice agent, people must be told it is an AI unless that is obvious to a reasonably well-informed person. Article 50 says the notice must arrive "at the latest at the time of the first interaction."
+This has applied since August 2. If your site has a chatbot or voice agent, people must be told it is an AI unless that is obvious to a reasonably well-informed person. Article 50 says the notice must arrive "at the latest at the time of the first interaction." In the United States, three state [AI chatbot laws take effect on January 1, 2027](/articles/ai-chatbot-laws-2027), and most support bots are exempt from them.
 
 ### Label realistic AI-made media
 
