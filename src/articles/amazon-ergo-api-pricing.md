@@ -2,6 +2,7 @@
 title: "Amazon Ergo API Pricing: $1 In, $3 Out and the Monthly Math"
 description: "Amazon Ergo API pricing on Bedrock is $1 in and $3 out per million tokens. See the monthly cost, the license terms, the limits and how to build an app on it."
 date: "2026-12-02"
+updated: "2026-12-10"
 author: "Khalid BABA"
 tags: ["Amazon Ergo", "AI API", "AI Pricing", "Open-Weight Models"]
 topic: "ai-agents-tools"
@@ -105,7 +106,7 @@ If this is your first build, read [how to build an app without coding](/articles
 ## Honest limits
 
 - The benchmark and speed figures are Amazon's. Independent results may rank Ergo differently.
-- Ergo is text only, and the model card lists Bedrock Knowledge Bases as not supported.
+- Ergo is text only, and the model card lists Bedrock Knowledge Bases as not supported. For image features, see our breakdown of [Nano Banana 3 API pricing](/articles/nano-banana-3-api-pricing).
 - Youmake builds the app around the model. The AI call depends on your Bedrock key and the generated server function, so read that code and test it before you invite users.
 
 ## FAQ
