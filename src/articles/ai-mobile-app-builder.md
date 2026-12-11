@@ -6,7 +6,7 @@ author: "Khalid BABA"
 tags: ["AI Mobile App Builder", "Mobile Apps", "Youmake", "Vibe Coding", "No-Code"]
 topic: "vibe-coding"
 keywords: ["ai mobile app builder", "ai app builder for mobile", "build a mobile app with ai", "mobile app builder no code", "create an app from a prompt"]
-updated: "2026-11-19"
+updated: "2026-12-11"
 published: true
 ---
 
@@ -89,7 +89,7 @@ A weak prompt gets a generic app. A strong prompt names the user, the screens an
 - Youmake has no free plan. The entry point is the $1, 3-day trial (card required), then paid plans: Starter at $20 a month, Builder at $45 and Agency at $120.
 - Credits are finite on every plan. One clear request usually beats five vague ones.
 - An AI-built app is a strong first version, not a finished product. Test it with real users, and have a developer review anything that handles money or sensitive data.
-- Publishing to an app store has its own review rules and accounts that no builder removes. Check each store's current requirements before you plan a launch date.
+- Publishing to an app store has its own review rules and accounts that no builder removes. Check each store's current requirements before you plan a launch date. On Google Play, for example, a new personal account needs 12 testers for 14 days first, as our guide to [publishing a Google AI Studio Android app](/articles/google-ai-studio-android-app) explains.
 
 ## Where to go next
 

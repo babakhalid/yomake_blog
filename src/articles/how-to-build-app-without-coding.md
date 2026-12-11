@@ -2,7 +2,7 @@
 title: "How to Build an App Without Coding in 2026 (Step-by-Step Guide)"
 description: "Build a real, working app without writing a single line of code. This step-by-step guide shows you exactly how to go from idea to live application using AI — no programming required."
 date: "2026-05-10"
-updated: "2026-10-25"
+updated: "2026-12-11"
 author: "Khalid BABA"
 tags: ["No-Code", "AI Development", "Tutorial", "App Builder", "Vibe Coding", "Youmake"]
 topic: "vibe-coding"
@@ -40,7 +40,7 @@ What you *can't* easily build (yet):
 - ❌ Operating systems or hardware drivers
 - ❌ High-frequency trading systems
 
-For 95% of app ideas, AI has you covered.
+For 95% of app ideas, AI has you covered. If a native Android app is the goal, read what a [Google AI Studio Android app](/articles/google-ai-studio-android-app) needs before Google Play will list it publicly.
 
 ## Step 1: Define Your App Clearly
 
