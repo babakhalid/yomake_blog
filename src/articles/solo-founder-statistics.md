@@ -2,6 +2,7 @@
 title: "Solo Founder Statistics 2026: 82% Have No Revenue. Sell First"
 description: "New solo founder statistics: 61% of 970 startups have one founder and 82% of them report no revenue. What the data says, plus a Youmake prompt to sell first."
 date: "2026-11-26"
+updated: "2026-12-12"
 author: "Khalid BABA"
 tags: ["Founders", "Solo Founders", "Revenue", "MVP", "Youmake"]
 topic: "founders"
@@ -37,7 +38,7 @@ The report sums it up this way: "Getting a product live has become the easy part
 
 Building got cheap. Carta's Solo Founders Report found that the share of new startups with one founder rose from 23.7% in 2019 to 36.3% in the first half of 2025. Gusto's 2026 New Business Formation report, released in May, found that 60% of new business owners used AI to help launch in 2025. A syndicated feature called "The rise of the solo startup" repeated those figures on local news sites on November 20, 2026, alongside a founder who estimated that AI tools had saved about six months of development.
 
-The same Carta report has a less cheerful number. Solo-led companies were 30% of startups founded in 2024 and received 14.7% of the cash raised in priced equity rounds that year. Investors still prefer teams, so most solo founders will be paid by customers or not at all.
+The same Carta report has a less cheerful number. Solo-led companies were 30% of startups founded in 2024 and received 14.7% of the cash raised in priced equity rounds that year. Investors still prefer teams, so most solo founders will be paid by customers or not at all. Y Combinator does fund solo founders, and the [YC application deadlines for 2027](/articles/yc-application-deadline-2027) start on February 15.
 
 ## Does building an AI product help?
 
