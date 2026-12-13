@@ -2,7 +2,7 @@
 title: "Build a Course Website With AI: What Google's Update Changes"
 description: "Google now lets teachers read student Gemini Notebook chats and publish Gemini apps to Sites. Here is how to build your own course site with AI instead."
 date: "2026-10-28"
-updated: "2026-11-27"
+updated: "2026-12-13"
 author: "Khalid BABA"
 tags: ["AI in Education", "Course Website", "Google Classroom", "Teachers"]
 topic: "ai-education"
@@ -78,7 +78,7 @@ The two are not rivals for every teacher. A Gemini app is a fast way to make one
 
 - Google's insight summaries depend on your school's edition and admin settings. If your admin has not enabled Gemini Notebook, you will not see them, and Youmake does not replace that feature inside Classroom.
 - Youmake builds the site and the app. It does not grade, host a school's student records or certify compliance. Student-data duties stay with you.
-- AI-built quizzes still need a human review of every question and answer key.
+- AI-built quizzes still need a human review of every question and answer key. Our guide to an [AI quiz maker for teachers](/articles/ai-quiz-maker-for-teachers) gives a six-step workflow for that review.
 - Credits are consumed by each change you request, so plan your site on paper first and make fewer, larger requests.
 
 For the policy side, our look at [state AI education rules](/articles/ai-education-legislation-2026-states-are-writing-the-rules) explains why more schools are asking what AI tools can see, and [how teachers are learning to build AI agents](/articles/teachers-building-ai-agents-classroom-instruction) shows where classroom practice is heading. More on this subject is in the [AI in Education hub](/topics/ai-education).

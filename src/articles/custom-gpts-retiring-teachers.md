@@ -2,6 +2,7 @@
 title: "Custom GPTs Retiring Dec 11: What Teachers Should Save Now"
 description: "Custom GPTs retire on December 11, 2026 and shared links stop working. See what moves to a plugin, what to save, and how to rebuild a class study hub."
 date: "2026-12-05"
+updated: "2026-12-13"
 author: "Khalid BABA"
 tags: ["AI in Education", "ChatGPT", "Teachers", "Custom GPTs"]
 topic: "ai-education"
@@ -70,7 +71,7 @@ Paste this prompt, replace the bracketed parts, and add the instructions you sav
 Then:
 
 1. **Load your real content.** Paste questions and answers from your saved files into the chat, one unit at a time, and check the preview after each.
-2. **Read every answer key.** The agent can draft explanations. You are the one who knows whether they are right.
+2. **Read every answer key.** The agent can draft explanations. You are the one who knows whether they are right. For a quiz-only build, follow our guide to an [AI quiz maker for teachers](/articles/ai-quiz-maker-for-teachers).
 3. **Keep it account-free.** A quiz that scores in the browser collects nothing. If you later want saved progress, Youmake integrates with Supabase, but read your [classroom AI policy](/articles/classroom-ai-policy) and district data rules first.
 4. **Run the security scan** before publishing.
 5. **Publish to your own domain** and ask IT to confirm the address passes the school filter.
