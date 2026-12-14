@@ -7,7 +7,7 @@ tags: ["Vibe Coding", "AI Models", "Benchmarks", "Youmake", "AI App Builder"]
 topic: "vibe-coding"
 keywords: ["vibe code bench", "vibe code bench 1-100", "update a vibe coded app", "add features to ai built app", "gpt-6.2 astra coding"]
 image: "/images/blog/vibe-code-bench.jpg"
-updated: "2026-11-25"
+updated: "2026-12-14"
 published: true
 ---
 
@@ -34,7 +34,7 @@ The scoring is strict. A task's score is the number of consecutive passing reque
 
 Selected rows from the Vals AI leaderboard, checked on November 21, 2026. Eleven models are listed in total.
 
-GPT-6.2 Astra itself is new. OpenAI announced Astra and its cheaper sibling Sol this week, and [GitHub made both available in Copilot](https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available/) on November 17. OpenAI lists Astra at $8 per million input tokens and $40 per million output tokens.
+GPT-6.2 Astra itself is new. OpenAI announced Astra and its cheaper sibling Sol this week, and [GitHub made both available in Copilot](https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available/) on November 17. OpenAI lists Astra at $8 per million input tokens and $40 per million output tokens. Its successor arrived on December 11 at the same rates, and our guide to [GPT-6.3 Astra API pricing](/articles/gpt-6-3-astra-api-pricing) shows what that costs per month.
 
 Two findings matter more than the ranking:
 
