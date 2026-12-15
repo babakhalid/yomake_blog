@@ -2,6 +2,7 @@
 title: "Entry-Level Jobs and AI: 1.5M Jobs Short. Build Your First Rung"
 description: "A Burning Glass report finds white-collar industries 1.5 million jobs short and fewer openings for beginners. How to get client experience without the job."
 date: "2026-11-30"
+updated: "2026-12-15"
 author: "Khalid BABA"
 tags: ["Careers", "Entry-Level Jobs", "AI and Jobs", "Portfolio"]
 topic: "future-of-work"
@@ -85,7 +86,7 @@ Starter costs $20 a month for 40 credits, so one client project fits in a month.
 The report does not say that. It finds slower white-collar hiring and a smaller beginner share of postings in the industries using AI most. Across all postings the share fell 0.2%.
 
 **Which graduates are most affected?**
-A US Census Bureau study cited in the report found that graduates of the most AI-exposed majors, mostly computer science and related fields, became about 5 percentage points less likely to have a job in the three months after graduating, relative to the least exposed majors, since 2022.
+A US Census Bureau study cited in the report found that graduates of the most AI-exposed majors, mostly computer science and related fields, became about 5 percentage points less likely to have a job in the three months after graduating, relative to the least exposed majors, since 2022. For working adults, a separate analysis of the [jobs most exposed to AI](/articles/jobs-most-exposed-to-ai) found that 88 of 115 such occupations are still projected to grow.
 
 **How do I get experience if nobody will hire me without it?**
 Do one scoped project for a real client, ship it, and write up the requirements, the feedback and the result. That shows the stakeholder skills entry-level postings mention more often than they did in 2019.

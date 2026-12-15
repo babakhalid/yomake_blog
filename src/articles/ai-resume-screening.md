@@ -2,6 +2,7 @@
 title: "AI Resume Screening: 81% Hit It. Build a Route Around It"
 description: "AI resume screening hit 81% of out-of-work tech workers in a TechEquity survey. What the report found, and how to build a proof page people can forward."
 date: "2026-12-08"
+updated: "2026-12-15"
 author: "Khalid BABA"
 tags: ["Careers", "Job Search", "Tech Layoffs", "Portfolio"]
 topic: "future-of-work"
@@ -35,7 +36,7 @@ The survey landed in a rough week for layoff news. Challenger, Gray & Christmas 
 
 Read the table again as a description of one channel. Automated rejection, ghost postings and AI interviews all happen to people who found a listing and filled in a form. Each one is a point where your application can stop before a person has looked at your work.
 
-The survey doesn't measure referrals or contract work, so it can't tell you how much better those routes perform. What it does show is how many places the form route can fail, and what waiting costs: two thirds of out-of-work respondents had drawn down their savings.
+The survey doesn't measure referrals or contract work, so it can't tell you how much better those routes perform. What it does show is how many places the form route can fail, and what waiting costs: two thirds of out-of-work respondents had drawn down their savings. If you are still employed and wondering how long your role will last, see which of the [jobs most exposed to AI](/articles/jobs-most-exposed-to-ai) are projected to shrink by 2035.
 
 A former colleague who vouches for you, a hiring manager who replies to a direct note, a small company that needs two weeks of help: all three start with a person. That person will ask the same question. "Can you send me something I can pass along?" A resume answers it poorly, because a resume lists claims. A page that shows two or three finished pieces of work, with your role and the result, gives them something to open and forward.
 
