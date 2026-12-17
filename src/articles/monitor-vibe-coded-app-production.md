@@ -2,7 +2,7 @@
 title: "Monitor a Vibe-Coded App in Production: Setup Guide"
 description: "Replit's new Monitoring Agent fixes production bugs on its own. Here is how to monitor a vibe-coded app on any stack, and build that safety net in Youmake."
 date: "2026-10-24"
-updated: "2026-11-21"
+updated: "2026-12-17"
 author: "Khalid BABA"
 tags: ["Vibe Coding", "Monitoring", "Production", "Youmake", "AI App Builder"]
 topic: "vibe-coding"
@@ -26,7 +26,7 @@ Replit's post does not say what plans include it, what it costs in credits, or h
 
 ## Why this matters if you build with AI
 
-A prototype that works on your laptop and a product that works for customers on a Tuesday night are different things. When you generate an app from a prompt, you did not write most of the code, so you also do not know where it will break. A payment webhook that times out, a database query that slows down once the table has 10,000 rows, an API key that expired: none of these show up in the preview.
+A prototype that works on your laptop and a product that works for customers on a Tuesday night are different things. When you generate an app from a prompt, you did not write most of the code, so you also do not know where it will break. A payment webhook that times out, a database query that slows down once the table has 10,000 rows, an API key that expired: none of these show up in the preview. Slow loading on phones does not show up there either, and our guide to [Core Web Vitals on vibe-coded sites](/articles/vibe-coding-core-web-vitals) covers how to measure and fix it.
 
 The usual failure is silence. A customer hits an error, closes the tab, and you hear about it three weeks later, if ever. If you are new to this style of building, the basics are in [what vibe coding is](/articles/what-is-vibe-coding) and [how to start vibe coding](/articles/how-to-start-vibe-coding). This article covers the step after launch. The full list of build-side topics is on the [vibe coding hub](/topics/vibe-coding).
 
