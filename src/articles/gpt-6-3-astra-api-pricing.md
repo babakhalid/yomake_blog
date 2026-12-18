@@ -2,6 +2,7 @@
 title: "GPT-6.3 Astra API Pricing: $8 In, $40 Out, 3 Ways to Overpay"
 description: "GPT-6.3 Astra API pricing stays at $8 in and $40 out per million tokens. See the three settings that double the bill, the monthly math, and what to build."
 date: "2026-12-14"
+updated: "2026-12-18"
 author: "Khalid BABA"
 tags: ["OpenAI", "AI API", "AI Pricing", "AI Agents"]
 topic: "ai-agents-tools"
@@ -98,7 +99,7 @@ If this is your first build, read [how to build an app without coding](/articles
 
 OpenAI's launch table puts GPT-6.3 Astra first in seven of nine rows against Claude Opus 5.5, Claude Fable 5.2 and Gemini 4 Neon. Those are OpenAI's figures. [DataCamp's review](https://www.datacamp.com/blog/gpt-6-3-astra) notes that Vals AI ranks the model first of 31 on its overall index, but 10th on its Finance Index and 8th on its Legal Index. Test it on your own task before you pay flagship rates.
 
-The same budgeting method works across vendors. See our guides to [Claude Fable 5.2 API pricing](/articles/claude-fable-5-2-api-pricing), [Gemini 4 Argon API pricing](/articles/gemini-4-argon-api-pricing) and [Nano Banana 3 API pricing](/articles/nano-banana-3-api-pricing). If you built on OpenAI's retired workflow tool, read the [OpenAI Agent Builder shutdown](/articles/openai-agent-builder-shutdown) guide. More coverage sits in the [AI Agents & Tools hub](/topics/ai-agents-tools).
+The same budgeting method works across vendors. See our guides to [Claude Fable 5.2 API pricing](/articles/claude-fable-5-2-api-pricing), [Gemini 4 Argon API pricing](/articles/gemini-4-argon-api-pricing) and [Nano Banana 3 API pricing](/articles/nano-banana-3-api-pricing). For voice features, [Gemini Live API pricing](/articles/gemini-live-api-pricing) is billed by the minute and needs its own math. If you built on OpenAI's retired workflow tool, read the [OpenAI Agent Builder shutdown](/articles/openai-agent-builder-shutdown) guide. More coverage sits in the [AI Agents & Tools hub](/topics/ai-agents-tools).
 
 ## Honest limits
 

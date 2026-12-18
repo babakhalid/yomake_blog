@@ -2,6 +2,7 @@
 title: "AI Receptionist for Small Business: 55% of Night Calls Missed"
 description: "Quo's data on 313 million calls: 19.3% of small businesses run an AI receptionist, yet most night calls go unanswered. What to set up beside the phone."
 date: "2026-12-16"
+updated: "2026-12-18"
 author: "Khalid BABA"
 tags: ["Small Business", "AI Receptionist", "AI Adoption", "Lead Capture", "Youmake"]
 topic: "ai-industry"
@@ -80,7 +81,7 @@ If you would rather start from a layout, the [plumbing website template](/templa
 
 The Quo numbers describe paying customers of one phone vendor, and Unite.AI notes that home services are overrepresented among the accounts with an industry on file. They are not a national adoption rate. Quo notes that Census Bureau data, which asks about AI anywhere in a business, shows the highest use at firms with 20 or more employees.
 
-A request page does not replace answering the phone. Someone with water coming through the ceiling wants a voice. The page is for everyone who would otherwise hang up on your voicemail.
+A request page does not replace answering the phone. Someone with water coming through the ceiling wants a voice. If you plan to add a voice agent to your own site or app, our [Gemini Live API pricing](/articles/gemini-live-api-pricing) guide works out what each minute of conversation costs. The page is for everyone who would otherwise hang up on your voicemail.
 
 Youmake has no phone number, call routing or built-in text messages. The site stores requests and shows them on your admin page. Getting a text or email the moment one arrives means connecting a messaging service, which is extra setup, and you should test it before you rely on it. Youmake is also paid from the first day: the trial is 3 days for $1 with a card, then Starter is $20 a month.
 
