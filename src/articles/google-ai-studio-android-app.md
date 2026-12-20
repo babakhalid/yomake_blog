@@ -7,6 +7,7 @@ tags: ["Google AI Studio", "Android Apps", "Vibe Coding", "Google Play", "Youmak
 topic: "vibe-coding"
 keywords: ["google ai studio android app", "build android app with google ai studio", "google ai studio google play", "ai android app builder", "google play 12 testers 14 days"]
 image: "/images/blog/google-ai-studio-android-app.jpg"
+updated: "2026-12-20"
 published: true
 ---
 
@@ -43,7 +44,7 @@ Then comes the rule that catches first-time builders. Google's Play Console help
 | Closed test with 12 opted-in testers | Play Console | 14 days, continuous |
 | Production access review | Play Console | Usually seven days or less |
 
-With a new personal account, plan on two to three weeks between "it works" and "anyone can install it". Recruit the 12 testers on the day you start building.
+With a new personal account, plan on two to three weeks between "it works" and "anyone can install it". Recruit the 12 testers on the day you start building. The same rule applies to [Lovable native mobile apps](/articles/lovable-native-mobile-apps), which launched on December 17 with store submission built in.
 
 ## What does this change for people who build with AI?
 
