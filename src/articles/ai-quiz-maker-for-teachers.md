@@ -2,6 +2,7 @@
 title: "AI Quiz Maker for Teachers: 45% Would Let AI Draft the Quiz"
 description: "A survey of 1,064 teachers shows where AI is welcome: 45% want it drafting quizzes, 4% want it talking to students. Build a quiz app that fits both."
 date: "2026-12-13"
+updated: "2026-12-21"
 author: "Khalid BABA"
 tags: ["AI in Education", "Teachers", "Quiz Apps", "AI Tools"]
 topic: "ai-education"
@@ -42,7 +43,7 @@ There are two ways to use AI in a quiz. In the first, AI works for you before cl
 
 The survey says teachers want the first and distrust the second. A small study gives a reason. Researchers at Cambridge University Press & Assessment watched 24 AS-level students across 48 maths tutoring sessions in April and May 2026, as Tes reported on December 1. The AI tutor's own maths was correct 93% of the time. Its feedback to students was accurate 88% of the time, and in some cases it praised an answer or a line of reasoning that was wrong. That is one tutor, one school and one subject, so treat it as an example.
 
-A fixed quiz does not carry that risk in the same way. If you wrote "B" in the answer key and B is right, every student who picks B is told so, every time. Any error in the key is yours to find once, before class, instead of appearing at random in front of a 14-year-old.
+A fixed quiz does not carry that risk in the same way. If you wrote "B" in the answer key and B is right, every student who picks B is told so, every time. Any error in the key is yours to find once, before class, instead of appearing at random in front of a 14-year-old. A December 2026 NBER study of more than 350 districts points the same way: [AI tools for teachers](/articles/do-ai-tools-for-teachers-work) that help them prepare materials before class were followed by small test score gains.
 
 Teachers ranked accuracy first, and a fixed quiz is the kind you can check. You cannot check what a chatbot will say to 120 students. You can check 20 answer keys.
 

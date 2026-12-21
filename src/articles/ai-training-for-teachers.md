@@ -2,7 +2,7 @@
 title: "AI Training for Teachers: Build the Course Colleges Rarely Run"
 description: "A survey of 268 teacher educators found 1% of programs teach AI as a standalone course. How to plan and publish your own AI training for teachers."
 date: "2026-11-20"
-updated: "2026-12-05"
+updated: "2026-12-21"
 author: "Khalid BABA"
 tags: ["AI in Education", "Teacher Training", "Professional Development", "Course Creators"]
 topic: "ai-education"
@@ -36,7 +36,7 @@ The most useful finding for anyone who runs training is about what blocks these 
 
 Colleges are not filling the gap for schools either. Among respondents who knew their program's arrangements, half said it has none of the AI-related partnerships with K-12 districts or schools that the survey listed, and 15% reported an agreement to provide AI professional development to a district's teachers.
 
-Training for working teachers is growing, but it has not reached everyone. The report cites earlier EdWeek Research Center surveys in which the share of current teachers reporting no AI training fell from nearly 60% in fall 2024 to 42% by winter 2025-26. It also points to the union-led program we covered in [400,000 teachers learning to build AI agents](/articles/teachers-building-ai-agents-classroom-instruction). That still leaves about four in ten teachers with none.
+Training for working teachers is growing, but it has not reached everyone. The report cites earlier EdWeek Research Center surveys in which the share of current teachers reporting no AI training fell from nearly 60% in fall 2024 to 42% by winter 2025-26. It also points to the union-led program we covered in [400,000 teachers learning to build AI agents](/articles/teachers-building-ai-agents-classroom-instruction). That still leaves about four in ten teachers with none. Training also shows up in results: in the national NBER study on [whether AI tools for teachers work](/articles/do-ai-tools-for-teachers-work), schools with stronger AI professional development saw larger test score gains.
 
 The pattern shows up outside the US too. On November 10, OpenAI published a report on AI guidance in schools across Europe, the Middle East and Africa. It draws on a ThinkYoung study of 5,000 secondary students in 10 European countries: 79% had used AI for homework or assignments, and 47% said someone had shown them how. EdTech Innovation Hub reported that 62% of the 600 teachers in the wider study used AI through a personal account with no link to their school. OpenAI sells AI to schools, so read its report with that in mind. Its figures still point the same way as the EdWeek survey: students and teachers are using AI ahead of any guidance.
 
