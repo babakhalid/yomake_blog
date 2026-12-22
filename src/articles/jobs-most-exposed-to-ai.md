@@ -2,6 +2,7 @@
 title: "Jobs Most Exposed to AI: 88 of 115 Are Projected to Grow"
 description: "The jobs most exposed to AI employ 26.7M US workers, yet 88 of the 115 roles are projected to grow. See the 27 that shrink and what to build if yours is one."
 date: "2026-12-15"
+updated: "2026-12-22"
 author: "Khalid BABA"
 tags: ["Careers", "AI and Jobs", "Side Business", "Job Outlook"]
 topic: "future-of-work"
@@ -55,7 +56,7 @@ One more finding matters if you were thinking of leaving office work for a trade
 5. Build one working thing that proves the offer. An intake form with a tracker behind it shows more than a resume line that says "proficient with AI tools."
 6. Put the link where people look: at the top of your resume, on LinkedIn, and in every message to someone who has seen you work. If you are applying through forms, read our piece on [AI resume screening](/articles/ai-resume-screening) first.
 
-Keep your job while you test the offer. The projections run to 2035, so you can try it on evenings and weekends before you depend on it.
+Keep your job while you test the offer. The projections run to 2035, so you can try it on evenings and weekends before you depend on it. The federal [SI Workforce Hub](/articles/si-workforce-hub) cites a study showing solo self-employment up 20% in the ten occupations most exposed to AI.
 
 [Start a 3-day Youmake trial for $1 and build your offer page this week →](https://www.youmake.dev/)
 
