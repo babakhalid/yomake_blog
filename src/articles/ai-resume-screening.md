@@ -2,7 +2,7 @@
 title: "AI Resume Screening: 81% Hit It. Build a Route Around It"
 description: "AI resume screening hit 81% of out-of-work tech workers in a TechEquity survey. What the report found, and how to build a proof page people can forward."
 date: "2026-12-08"
-updated: "2026-12-15"
+updated: "2026-12-23"
 author: "Khalid BABA"
 tags: ["Careers", "Job Search", "Tech Layoffs", "Portfolio"]
 topic: "future-of-work"
@@ -73,7 +73,7 @@ If you are weighing a buyout instead of recovering from a layoff, our piece on t
 ## Honest limits
 
 - The survey covers 373 people. The summary TechEquity published does not say how respondents were recruited or whether the results are weighted, so treat the percentages as a description of this group, not of every tech worker.
-- "AI screening or automated resume rejection" is what respondents said they experienced. Applicants usually can't see how an employer's system made a decision.
+- "AI screening or automated resume rejection" is what respondents said they experienced. Applicants usually can't see how an employer's system made a decision, though a draft rule under the [Illinois AI hiring law](/articles/illinois-ai-hiring-law) would make employers name the tool in the job posting.
 - A proof page does not get you past a filter. If a company only hires through its form, you still have to fill in the form. The page helps with the routes that go through people.
 - Contract work has its own costs: no benefits, uneven income and time spent selling.
 - Employers give more than one reason for cutting jobs. In Challenger's November report, market and economic conditions were cited more often than AI. Our article on [AI-washing in layoffs](/articles/ai-washing-layoffs-corporate-americas-favorite-excuse) looks at how much of the AI label holds up.

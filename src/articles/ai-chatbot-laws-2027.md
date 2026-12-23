@@ -2,6 +2,7 @@
 title: "AI Chatbot Laws 2027: Which Bots Are Exempt on January 1"
 description: "Three state AI chatbot laws start on January 1, 2027. A four-question test to see if your website bot or AI app is covered, and what to add if it is."
 date: "2026-12-09"
+updated: "2026-12-23"
 author: "Khalid BABA"
 tags: ["AI Regulation", "Chatbots", "Small Business", "AI Apps", "Youmake"]
 topic: "ai-industry"
@@ -56,7 +57,7 @@ The Cloud Security Alliance note says Colorado's consumer protection law allows 
 
 ## A second Colorado law, if your app scores people
 
-Colorado's SB26-189 also applies from January 1, 2027. It covers automated tools that materially influence a decision about someone's education, employment, housing, lending, insurance, health care or essential government services. Deployers must give notice at the point of interaction, and a person who gets an adverse outcome can ask for human review. If you built a tenant screening form or a tool that ranks applicants, read that law first. Our piece on [AI resume screening](/articles/ai-resume-screening) covers what applicants see.
+Colorado's SB26-189 also applies from January 1, 2027. It covers automated tools that materially influence a decision about someone's education, employment, housing, lending, insurance, health care or essential government services. Deployers must give notice at the point of interaction, and a person who gets an adverse outcome can ask for human review. If you built a tenant screening form or a tool that ranks applicants, read that law first. Our piece on [AI resume screening](/articles/ai-resume-screening) covers what applicants see, and the [Illinois AI hiring law](/articles/illinois-ai-hiring-law) already requires notice from employers with a single worker in the state.
 
 ## How to add chatbot disclosures with Youmake
 
