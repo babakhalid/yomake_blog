@@ -2,6 +2,7 @@
 title: "Gemini Live API Pricing: $0.023 a Minute, or $0.09 for Duplex"
 description: "Gemini Live API pricing after December 16: Live 1 tops out near $0.023 a minute of audio, Duplex 1 bills $0.09. The monthly math and what to build first."
 date: "2026-12-18"
+updated: "2026-12-24"
 author: "Khalid BABA"
 tags: ["Google", "Voice AI", "AI API", "AI Pricing", "AI Agents"]
 topic: "ai-agents-tools"
@@ -104,7 +105,7 @@ If this is your first build, read [how to build an app without coding](/articles
 
 Voice works when the user's hands are busy or when speaking is the point, as in language practice. It does not replace a form. Our piece on the [AI receptionist for small business](/articles/ai-receptionist-for-small-business) covers data from 313 million calls: businesses with a phone AI switched on still missed 55.3% of after-hours calls. Keep a written way in beside the microphone.
 
-The budgeting method here is the one we used for [GPT-6.3 Astra API pricing](/articles/gpt-6-3-astra-api-pricing), [Gemini 4 Argon API pricing](/articles/gemini-4-argon-api-pricing) and [Nano Banana 3 API pricing](/articles/nano-banana-3-api-pricing). More guides sit in the [AI Agents & Tools hub](/topics/ai-agents-tools).
+The budgeting method here is the one we used for [GPT-6.3 Astra API pricing](/articles/gpt-6-3-astra-api-pricing), [Gemini 4 Argon API pricing](/articles/gemini-4-argon-api-pricing) and [Nano Banana 3 API pricing](/articles/nano-banana-3-api-pricing). If your app also calls a Flash text model, note that [Gemini 3.8 Flash pricing doubles on January 1, 2027](/articles/gemini-3-8-flash-pricing). More guides sit in the [AI Agents & Tools hub](/topics/ai-agents-tools).
 
 ## Honest limits
 
