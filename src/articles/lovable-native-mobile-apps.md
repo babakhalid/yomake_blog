@@ -2,6 +2,7 @@
 title: "Lovable Native Mobile Apps: $99, 12 Testers and the Fine Print"
 description: "Lovable native mobile apps launched December 17. What the Expo build includes, the store fees and tester rules it can't remove, and how to plan your app."
 date: "2026-12-20"
+updated: "2026-12-25"
 author: "Khalid BABA"
 tags: ["Lovable", "Mobile Apps", "Vibe Coding", "App Store"]
 topic: "vibe-coding"
@@ -39,7 +40,7 @@ Lovable automates the paperwork, but Apple and Google still set the rules, and t
 
 People tend to miss two details here. First, cloud previews cannot use the camera, so any feature that scans, photographs or records needs a real phone and a developer account before you can test it. Second, the 14-day Google Play test starts only after you have 12 people opted in. If you don't have 12 testers lined up, the clock doesn't start. Our guide to [publishing a Google AI Studio Android app](/articles/google-ai-studio-android-app) walks through that closed test in detail.
 
-TechCrunch also notes that a wave of new AI-built apps could slow store review times, so leave slack in your launch date.
+TechCrunch also notes that a wave of new AI-built apps could slow store review times, so leave slack in your launch date. Every iPhone app also has to answer two new [App Store age rating questions](/articles/app-store-age-rating-questions) by January 12, covering location sharing and dating features.
 
 ## Do you need a store app at all?
 
