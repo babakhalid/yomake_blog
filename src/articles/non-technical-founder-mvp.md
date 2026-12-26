@@ -2,6 +2,7 @@
 title: "Non-Technical Founder MVP: 55% of Startups Skip the Engineer"
 description: "Stripe's census: 55% of 2026 software startups had no engineer write their first product. How to build a non-technical founder MVP and what to check first."
 date: "2026-12-19"
+updated: "2026-12-26"
 author: "Khalid BABA"
 tags: ["Founders", "MVP", "Non-Technical Founders", "Stripe Atlas", "Youmake"]
 topic: "founders"
@@ -42,7 +43,7 @@ The census shows where the work has moved: building got easier, while selling an
 1. **Stop waiting for a technical co-founder to build version one.** Scope the MVP to one job for one kind of customer and build it yourself. You can still bring in an engineer later, and you will have a working product to show them.
 2. **Put the saved time into selling.** Only 31% of founders said AI delivers its biggest value in sales and marketing. The [solo founder statistics](/articles/solo-founder-statistics) from November show the same gap: most solo founders had launched and had no revenue. Talk to buyers before you add features.
 3. **Do not plan around a raise.** 32% of founders named funding as their biggest challenge, and Stripe cites Carta data showing 13% fewer pre-seed deals in the first three quarters of 2026 than a year earlier. Among founders who planned to raise, 38% said AI led them to seek less money or stop raising. A small product that charges from day one, like the one in these [self-funded startup lessons](/articles/self-funded-startup), needs less of other people's money.
-4. **Watch what you spend on AI.** A third of operating expenses is a lot when you have no revenue. Among 2026 startups that spent on AI, more than a quarter put over half their operating expenses into it. Pick tools where you can see what each change costs before you make it.
+4. **Watch what you spend on AI.** A third of operating expenses is a lot when you have no revenue. Among 2026 startups that spent on AI, more than a quarter put over half their operating expenses into it. Pick tools where you can see what each change costs before you make it. If your product calls a model, [AI credits for solo founders](/articles/ai-credits-for-solo-founders) can cover some of the early usage.
 5. **Keep a human in the loop.** About a quarter of 2026 founders said their agents change their own instructions, tools or code with no human review. If you cannot read code, that is a risk you cannot see. Approve changes one at a time and test each one in the preview.
 6. **Own the code.** If no engineer wrote your product, the code is the only record of how it works. Keep a copy outside the tool that generated it.
 
