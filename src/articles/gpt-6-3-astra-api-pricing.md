@@ -2,7 +2,7 @@
 title: "GPT-6.3 Astra API Pricing: $8 In, $40 Out, 3 Ways to Overpay"
 description: "GPT-6.3 Astra API pricing stays at $8 in and $40 out per million tokens. See the three settings that double the bill, the monthly math, and what to build."
 date: "2026-12-14"
-updated: "2026-12-24"
+updated: "2026-12-27"
 author: "Khalid BABA"
 tags: ["OpenAI", "AI API", "AI Pricing", "AI Agents"]
 topic: "ai-agents-tools"
@@ -71,7 +71,7 @@ If you already run GPT-6.2 Astra, the upgrade is a one-line change at the same p
 4. **Cache the repeated part of the prompt.** A cached read costs $0.40 per million tokens instead of $8.
 5. **Send work that can wait to Batch.** Nightly reports and bulk processing cost half there.
 6. **Put Persistent mode behind a button and a budget.** Run it in a sandbox with limited permissions. OpenAI's safety notes say the model was "more likely to continue past warnings" in some evaluations, mainly in lower-severity cases.
-7. **Check your old model IDs.** OpenAI's deprecations page lists `gpt-5`, `gpt-5-mini`, `gpt-5-nano` and `o3` as shut down on December 11, 2026, and `gpt-4o` and `gpt-4.1` on January 14, 2027.
+7. **Check your old model IDs.** OpenAI's deprecations page lists `gpt-5`, `gpt-5-mini`, `gpt-5-nano` and `o3` as shut down on December 11, 2026, and `gpt-4o` and `gpt-4.1` on January 14, 2027. Our [GPT-4o API shutdown guide](/articles/gpt-4o-api-shutdown) lists the settings to change.
 
 You can build an app that does the first six without writing the plumbing yourself. [Start a 3-day Youmake trial for $1](https://www.youmake.dev/) (card required) and use the prompt in the next section.
 

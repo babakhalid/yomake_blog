@@ -2,6 +2,7 @@
 title: "OpenAI Agent Builder Shutdown: 3 Paths if You Missed the Export"
 description: "OpenAI Agent Builder shutdown took effect November 30, 2026. See what still works, three ways to rebuild a workflow, and how to ship it as an app in Youmake."
 date: "2026-12-06"
+updated: "2026-12-27"
 author: "Khalid BABA"
 tags: ["OpenAI", "Agent Builder", "AI Agents", "Migration", "Youmake"]
 topic: "ai-agents-tools"
@@ -30,7 +31,7 @@ Three things survived:
 - ChatKit, the embeddable chat interface. OpenAI's Agent Builder page now says that to run the agent behind your chat UI on your own server, you use a custom ChatKit integration.
 - The Responses API, which Pickaxe's write-up notes is not part of this deprecation.
 
-One more date matters if you kept an export. The same deprecations page lists `gpt-5`, `gpt-5-mini`, `gpt-5-nano` and `o3` for shutdown on December 11, 2026. Search your exported code for model names before you deploy it.
+One more date matters if you kept an export. The same deprecations page lists `gpt-5`, `gpt-5-mini`, `gpt-5-nano` and `o3` for shutdown on December 11, 2026. Search your exported code for model names before you deploy it. If it calls GPT-4o or GPT-4.1, follow our [GPT-4o API shutdown](/articles/gpt-4o-api-shutdown) checklist before January 14.
 
 ## What are your options after the OpenAI Agent Builder shutdown?
 
