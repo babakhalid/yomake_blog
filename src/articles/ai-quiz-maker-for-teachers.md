@@ -2,7 +2,7 @@
 title: "AI Quiz Maker for Teachers: 45% Would Let AI Draft the Quiz"
 description: "A survey of 1,064 teachers shows where AI is welcome: 45% want it drafting quizzes, 4% want it talking to students. Build a quiz app that fits both."
 date: "2026-12-13"
-updated: "2026-12-21"
+updated: "2026-12-28"
 author: "Khalid BABA"
 tags: ["AI in Education", "Teachers", "Quiz Apps", "AI Tools"]
 topic: "ai-education"
@@ -99,7 +99,7 @@ It can write a draft. In the Cimore survey, 45% of teachers leaned toward AI for
 The survey points to no: 79% of teachers want one-on-one conversations with students kept fully human. A chatbot inside an app also needs your own API key, a per-use cost and a privacy review. For minors, get district approval first.
 
 **Do students need an account?**
-No. A quiz that scores in the browser needs no sign-up and stores no student data. Data privacy was a priority for 44% of teachers in the survey.
+No. A quiz that scores in the browser needs no sign-up and stores no student data. Data privacy was a priority for 44% of teachers in the survey. If you do store student data in California, check the [AB 1159 student privacy](/articles/ab-1159-student-privacy) rules that start on January 1, 2027.
 
 For more guides for teachers and trainers, see the [AI in Education hub](/topics/ai-education).
 
