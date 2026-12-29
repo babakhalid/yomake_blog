@@ -7,7 +7,7 @@ tags: ["Google AI Studio", "Android Apps", "Vibe Coding", "Google Play", "Youmak
 topic: "vibe-coding"
 keywords: ["google ai studio android app", "build android app with google ai studio", "google ai studio google play", "ai android app builder", "google play 12 testers 14 days"]
 image: "/images/blog/google-ai-studio-android-app.jpg"
-updated: "2026-12-20"
+updated: "2026-12-29"
 published: true
 ---
 
@@ -101,7 +101,7 @@ New to building this way? Start with [how to build an app without coding](/artic
 ## Honest limits
 
 - We read Google's announcement, the AI Studio documentation and the Play Console help pages on December 11, 2026. We did not build and submit an app ourselves, so the timings above are Google's stated minimums.
-- The 14-day closed test applies to personal accounts created after November 13, 2023. Google's rule names personal accounts, and organization accounts go through a different verification process.
+- The 14-day closed test applies to personal accounts created after November 13, 2023. Google's rule names personal accounts, and organization accounts go through a different verification process. Sharing the APK outside Play has its own rule from 2027, covered in our guide to [Android developer verification](/articles/android-developer-verification).
 - A web app is not a store listing. People will not find it by searching Google Play, and it cannot use every device feature a native app can.
 - Youmake has no free plan. The entry point is a 3-day trial for $1 with a card, then Starter at $20 a month, Builder at $45 and Agency at $120.
 
