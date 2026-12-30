@@ -2,6 +2,7 @@
 title: "SI Workforce Hub: Solo Work Is Up 20% in 10 AI-Exposed Jobs"
 description: "The SI Workforce Hub, the new federal AI jobs tracker, shows solo self-employment up 20% in 10 AI-exposed jobs. See what that means and how to test an offer."
 date: "2026-12-22"
+updated: "2026-12-30"
 author: "Khalid BABA"
 tags: ["Careers", "Self-Employment", "AI and Jobs", "AI Policy"]
 topic: "future-of-work"
@@ -73,7 +74,7 @@ There is a less cheerful explanation for the same numbers. The report itself not
 5. Send it to ten people who know your work. Ask who they know with that problem.
 6. Set a stop date. If nobody has booked a call by the end of January, change the client type or the offer before you spend more.
 
-If you want ideas for what to sell, our breakdown of [AI freelance projects](/articles/ai-freelance-projects) shows which kinds of work carry bigger budgets.
+If you want ideas for what to sell, our breakdown of [AI freelance projects](/articles/ai-freelance-projects) shows which kinds of work carry bigger budgets. Visa's card data on who is [starting an AI side business](/articles/ai-side-business) shows what those people pay for once the product is live.
 
 [Start a 3-day Youmake trial for $1 and publish your offer page →](https://www.youmake.dev/)
 
