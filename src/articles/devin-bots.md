@@ -1,6 +1,6 @@
 ---
-title: "Devin Bots Explained: Templates, Pricing and What to Do Now"
-description: "Devin Bots launched November 17, 2026. See what these always-on agent teams do, which plans include them, and what to build first if you have no codebase."
+title: "What are Devin Bots? Six templates and how pricing works"
+description: "See how Devin Bots turn tickets into pull requests, what each of the six templates does and which plans included access at launch."
 date: "2026-11-18"
 author: "Khalid BABA"
 tags: ["Devin Bots", "AI Agents", "Coding Agents", "Youmake"]

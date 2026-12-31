@@ -170,10 +170,10 @@ Skills transform OpenClaw from a chatbot into a true digital assistant that know
 
 ## Related Articles
 
-- [Getting Started with OpenClaw](/article/getting-started-with-openclaw) — Setup guide for beginners
-- [Automate with Cron Jobs](/article/openclaw-automation-cron-jobs) — Use skills in scheduled tasks
-- [Customize Your Assistant](/article/openclaw-memory-personality-customization) — Personalize behavior and memory
-- [Multi-Platform Integration](/article/openclaw-telegram-discord-integration) — Connect Telegram, Discord, and more
+- [Getting Started with OpenClaw](/articles/getting-started-with-openclaw) — Setup guide for beginners
+- [Automate with Cron Jobs](/articles/openclaw-automation-cron-jobs) — Use skills in scheduled tasks
+- [Customize Your Assistant](/articles/openclaw-memory-personality-customization) — Personalize behavior and memory
+- [Multi-Platform Integration](/articles/openclaw-telegram-discord-integration) — Connect Telegram, Discord, and more
 
 ---
 

@@ -212,10 +212,10 @@ Traditional assistants wait for you to ask. OpenClaw anticipates your needs and 
 
 ## Related Articles
 
-- [Getting Started with OpenClaw](/article/getting-started-with-openclaw) — Installation and setup guide
-- [Skills & Plugins](/article/openclaw-skills-extend-ai-assistant) — Extend your assistant's capabilities
-- [Telegram & Discord](/article/openclaw-telegram-discord-integration) — Connect to messaging platforms
-- [Memory & Personality](/article/openclaw-memory-personality-customization) — Customize how your assistant behaves
+- [Getting Started with OpenClaw](/articles/getting-started-with-openclaw) — Installation and setup guide
+- [Skills & Plugins](/articles/openclaw-skills-extend-ai-assistant) — Extend your assistant's capabilities
+- [Telegram & Discord](/articles/openclaw-telegram-discord-integration) — Connect to messaging platforms
+- [Memory & Personality](/articles/openclaw-memory-personality-customization) — Customize how your assistant behaves
 
 ---
 

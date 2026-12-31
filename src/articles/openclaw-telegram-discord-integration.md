@@ -172,10 +172,10 @@ Your AI assistant is now truly portable — available wherever you need it.
 
 ## Related Articles
 
-- [Getting Started with OpenClaw](/article/getting-started-with-openclaw) — First steps with your AI assistant
-- [Extend with Skills](/article/openclaw-skills-extend-ai-assistant) — Add capabilities via plugins
-- [Automate Everything](/article/openclaw-automation-cron-jobs) — Cron jobs and scheduled tasks
-- [Personalize Your Assistant](/article/openclaw-memory-personality-customization) — Memory and customization guide
+- [Getting Started with OpenClaw](/articles/getting-started-with-openclaw) — First steps with your AI assistant
+- [Extend with Skills](/articles/openclaw-skills-extend-ai-assistant) — Add capabilities via plugins
+- [Automate Everything](/articles/openclaw-automation-cron-jobs) — Cron jobs and scheduled tasks
+- [Personalize Your Assistant](/articles/openclaw-memory-personality-customization) — Memory and customization guide
 
 ---
 

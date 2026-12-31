@@ -13,7 +13,7 @@ import {
   getAllArticles,
   getArticleBySlug,
   getArticleTopic,
-  getArticlesByTopic,
+  relatedArticles,
   extractHeadings,
   getImageSize,
   lastModified,
@@ -73,7 +73,7 @@ export default async function ArticlePage({ params }: Props) {
   const { frontmatter } = article;
   const articleUrl = `/articles/${slug}`;
   const topic = getArticleTopic(article);
-  const moreInTopic = getArticlesByTopic(topic.slug).filter((item) => item.slug !== slug).slice(0, 5);
+  const moreInTopic = relatedArticles(article);
   const [content, coverSize] = await Promise.all([
     loadArticleContent(slug),
     frontmatter.image ? getImageSize(frontmatter.image) : undefined,

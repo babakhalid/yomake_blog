@@ -1,6 +1,6 @@
 ---
-title: "Free AI Website Builders in 2026: What's Actually Free (and When to Pay)"
-description: "Which AI website builders are actually free in 2026? We compare the free plans of Framer, Wix, Durable, Lovable, Bolt.new, v0, Base44 and Hostinger Horizons: what you get, the catch, and when paying makes sense. Checked October 2026."
+title: "Free AI website builders compared: domains, branding and limits"
+description: "Compare eight AI website builders and trials. Check where you can publish, whose branding appears and when a custom domain requires a paid plan."
 date: "2026-10-15"
 updated: "2026-11-05"
 author: "Khalid BABA"

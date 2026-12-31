@@ -33,6 +33,26 @@ export function getArticlesByTopic(topicSlug: string): ArticleMeta[] {
   return articles.filter((article) => getArticleTopic(article).slug === topicSlug);
 }
 
+/** Link adjacent posts in both directions, then prefer shared subject tags. */
+export function relatedArticles(article: ArticleMeta): ArticleMeta[] {
+  const group = getArticlesByTopic(getArticleTopic(article).slug);
+  const current = group.indexOf(article);
+  const tags = new Set(article.frontmatter.tags.map(tag => tag.toLowerCase()));
+  const candidates = group
+    .map((item, index) => ({ item, distance: Math.abs(index - current) }))
+    .filter(({ item }) => item.slug !== article.slug && !item.frontmatter.noindex)
+    .map(({ item, distance }) => ({
+      item,
+      distance,
+      overlap: item.frontmatter.tags.filter(tag => tags.has(tag.toLowerCase())).length,
+    }));
+  return candidates
+    .sort((a, b) => Number(b.distance === 1) - Number(a.distance === 1)
+      || b.overlap - a.overlap || a.distance - b.distance)
+    .slice(0, 5)
+    .map(({ item }) => item);
+}
+
 /** Last substantive change. Keep it honest: Google stops trusting lastmod that moves in bulk. */
 export function lastModified(article: ArticleMeta): string {
   const { date, updated } = article.frontmatter;

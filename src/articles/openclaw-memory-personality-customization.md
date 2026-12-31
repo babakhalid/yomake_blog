@@ -238,10 +238,10 @@ Take 30 minutes to set up your workspace files. The return on that investment co
 
 ## Related Articles
 
-- [Getting Started with OpenClaw](/article/getting-started-with-openclaw) — Begin your AI assistant journey
-- [Skills & Plugins](/article/openclaw-skills-extend-ai-assistant) — Add powerful capabilities
-- [Telegram & Discord Setup](/article/openclaw-telegram-discord-integration) — Multi-platform integration
-- [Automation & Cron](/article/openclaw-automation-cron-jobs) — Schedule tasks automatically
+- [Getting Started with OpenClaw](/articles/getting-started-with-openclaw) — Begin your AI assistant journey
+- [Skills & Plugins](/articles/openclaw-skills-extend-ai-assistant) — Add powerful capabilities
+- [Telegram & Discord Setup](/articles/openclaw-telegram-discord-integration) — Multi-platform integration
+- [Automation & Cron](/articles/openclaw-automation-cron-jobs) — Schedule tasks automatically
 
 ---
 

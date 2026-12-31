@@ -29,6 +29,7 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      { source: '/article/:slug', destination: '/articles/:slug', permanent: true },
       { source: '/blog', destination: '/', permanent: true },
       { source: '/blog/:slug', destination: '/articles/:slug', permanent: true },
       { source: '/index.html', destination: '/', permanent: true },

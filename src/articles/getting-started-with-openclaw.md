@@ -115,10 +115,10 @@ OpenClaw is more than an AI assistant — it's your AI-powered digital companion
 
 ## Related Articles
 
-- [OpenClaw Skills: Extend Your AI Assistant](/article/openclaw-skills-extend-ai-assistant) — Learn to add powerful plugins
-- [Connect to Telegram & Discord](/article/openclaw-telegram-discord-integration) — Multi-platform setup guide
-- [Automate with Cron Jobs](/article/openclaw-automation-cron-jobs) — Schedule tasks and reminders
-- [Customize Memory & Personality](/article/openclaw-memory-personality-customization) — Make it truly yours
+- [OpenClaw Skills: Extend Your AI Assistant](/articles/openclaw-skills-extend-ai-assistant) — Learn to add powerful plugins
+- [Connect to Telegram & Discord](/articles/openclaw-telegram-discord-integration) — Multi-platform setup guide
+- [Automate with Cron Jobs](/articles/openclaw-automation-cron-jobs) — Schedule tasks and reminders
+- [Customize Memory & Personality](/articles/openclaw-memory-personality-customization) — Make it truly yours
 
 ---
 
