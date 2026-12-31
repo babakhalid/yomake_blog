@@ -2,7 +2,7 @@
 title: "Client Portal Builder: Make One With AI, No Code"
 description: "Client portal builder guide for freelancers and agencies: what to include, a prompt to paste into Youmake, and how to white label and hand it off."
 date: "2026-10-21"
-updated: "2026-11-14"
+updated: "2026-12-30"
 author: "Khalid BABA"
 tags: ["Client Portal", "Freelancers", "Agencies", "No-Code", "Youmake"]
 topic: "future-of-work"
@@ -12,7 +12,9 @@ published: true
 
 A client portal builder lets you give each client one private place for project updates, files, invoices and approvals, instead of a trail of email threads. You no longer need a developer or an expensive SaaS seat per client to get one. With [Youmake](https://www.youmake.dev/), an AI app builder for websites, web apps, mobile apps and slide decks, you can describe the portal in plain English and have a working first version in an afternoon.
 
-This guide is for freelancers, consultants and small agencies. It covers what a portal needs, a prompt you can paste, and how to hand the result over to a client. If you are new to building this way, start with [what vibe coding is](/articles/what-is-vibe-coding) and the [7-step beginner plan](/articles/how-to-start-vibe-coding). If you are leaving a big employer and heading into consulting, the [Microsoft Voluntary Exit Offer](/articles/microsoft-voluntary-exit-offer) guide shows how to pair a portal with a one-page site. If you are leaving a big employer and heading into consulting, the [Microsoft Voluntary Exit Offer](/articles/microsoft-voluntary-exit-offer) guide shows how to pair a portal with a one-page site.
+This guide is for freelancers, consultants and small agencies. It covers what a portal needs, a prompt you can paste, and how to hand the result over to a client. If you are new to building this way, start with [what vibe coding is](/articles/what-is-vibe-coding) and the [7-step beginner plan](/articles/how-to-start-vibe-coding). If you are leaving a big employer and heading into consulting, the [Microsoft Voluntary Exit Offer](/articles/microsoft-voluntary-exit-offer) guide shows how to pair a portal with a one-page site.
+
+For a manufacturing client, a [quote request form with drawing revisions](/articles/quote-request-form) gives buyers a way to change one part without replacing the whole order.
 
 ## What is a client portal, and who needs one?
 
