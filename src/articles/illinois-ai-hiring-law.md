@@ -2,6 +2,7 @@
 title: "Illinois AI Hiring Law: The 6-Item Notice and Homepage Link"
 description: "The Illinois AI hiring law covers employers with one worker. See which tools need a notice, the six items to list, and how to build the page this week."
 date: "2026-12-23"
+updated: "2026-12-31"
 author: "Khalid BABA"
 tags: ["AI Regulation", "Hiring", "Small Business", "Illinois", "Youmake"]
 topic: "ai-industry"
@@ -16,7 +17,7 @@ The Illinois AI hiring law behind the draft has been in force since January 1, 2
 
 ## Who does the Illinois AI hiring law cover?
 
-The law is Public Act 103-804, also known as HB 3773. It amended the Illinois Human Rights Act, which law firm Ogletree Deakins says applies to anyone "employing one or more employees within Illinois during 20 or more calendar weeks" in the year of the alleged violation or the year before, with limited exceptions. An April presentation hosted by the Illinois Human Rights Commission adds that you don't need a physical location in the state.
+The law is Public Act 103-804, also known as HB 3773. It amended the Illinois Human Rights Act, which law firm Ogletree Deakins says applies to anyone "employing one or more employees within Illinois during 20 or more calendar weeks" in the year of the alleged violation or the year before, with limited exceptions. An April presentation hosted by the Illinois Human Rights Commission adds that you don't need a physical location in the state. If you also use AI to score applicants from Colorado, the [Colorado AI law](/articles/colorado-ai-law-small-business) adds its own notice from January 1, 2027.
 
 The statute covers recruitment, hiring, promotion, discipline, discharge and other terms of employment. It bars AI that has a discriminatory effect on protected groups. Failing to give notice is a separate violation, even when the tool treated everyone fairly.
 
