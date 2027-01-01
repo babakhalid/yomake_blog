@@ -2,6 +2,7 @@
 title: "GPT-4o API Shutdown on January 14: 4 Settings to Change First"
 description: "The GPT-4o API shutdown is January 14, 2027. See which model names stop, the 4 settings to change for GPT-6 Luna, the cost math, and how to test your app."
 date: "2026-12-27"
+updated: "2027-01-01"
 author: "Khalid BABA"
 tags: ["OpenAI", "GPT-4o", "AI API", "Migration"]
 topic: "ai-agents-tools"
@@ -28,7 +29,7 @@ OpenAI's deprecations page lists the short names as well as the dated versions. 
 Three neighbors are easy to miss:
 
 - **Fine-tuned models** shut down with the model they were trained from. Luna does not support fine-tuning, so a tuned GPT-4o mini needs a new prompt with examples in it, and time to test.
-- **Voice output** goes earlier. `tts-1`, `tts-1-hd` and `gpt-4o-mini-tts` stop on January 6.
+- **Voice output** goes earlier. `tts-1`, `tts-1-hd` and `gpt-4o-mini-tts` stop on January 6. Our [OpenAI TTS shutdown](/articles/openai-tts-shutdown) guide covers what to save first and what replaces them.
 - **Transcription** goes later. `whisper-1` and `gpt-4o-transcribe` stop on February 26.
 
 If you call these models through Microsoft Azure, you are on another calendar. Microsoft's schedule shows April 14, 2027 for the same GPT-4o, GPT-4o mini, GPT-4.1 and GPT-4.1 mini versions. The older `2024-05-13` version of GPT-4o retires there on January 14.
