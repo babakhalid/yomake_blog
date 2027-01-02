@@ -2,7 +2,7 @@
 title: "OpenAI Acquires Odessia 27 Days After Launch: Founder Lessons"
 description: "OpenAI acquires Odessia 27 days after its public launch and the service closes. What vertical AI founders should build, own and ship now, with a Youmake prompt."
 date: "2026-11-11"
-updated: "2026-12-04"
+updated: "2027-01-02"
 author: "Khalid BABA"
 tags: ["Founders", "OpenAI", "Vertical AI", "MVP", "Youmake"]
 topic: "founders"
@@ -43,7 +43,7 @@ For founders, the useful question is no longer which model to use. Ask what you 
 
 **3. Launch in public early.** Odessia was acquired 27 days after it opened to everyone. Do not plan a company around being bought in a month. But nothing happens to a product nobody can visit, and customers and buyers find you the same way: through a live URL. If you have never shipped one, start with the guide to [building an app without coding](/articles/how-to-build-app-without-coding).
 
-**4. Assume the big platforms will enter your category.** OpenAI now has a travel team. If your whole product is a prompt wrapped around someone else's model, the model's owner can ship it as a feature. The licensed and hand-checked parts are harder to copy, so put your time there.
+**4. Assume the big platforms will enter your category.** OpenAI now has a travel team. If your whole product is a prompt wrapped around someone else's model, the model's owner can ship it as a feature. Our review of [why AI startups failed in 2026](/articles/failed-ai-startups-2026) has recent examples. The licensed and hand-checked parts are harder to copy, so put your time there.
 
 **[Build your first vertical MVP in Youmake, with a 3-day trial for $1 →](https://www.youmake.dev/)**
 
